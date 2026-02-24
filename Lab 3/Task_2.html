@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LAB03 - Task 2: Value-Based Coloring</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    body {
+      background: #1a1a2e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: monospace;
+      color: #eee;
+    }
+    h2 { margin-bottom: 20px; letter-spacing: 2px; }
+    svg { background: #16213e; border-radius: 10px; box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+
+    /* Legend */
+    .legend { display: flex; gap: 24px; margin-top: 16px; font-size: 13px; }
+    .legend-item { display: flex; align-items: center; gap: 6px; }
+    .legend-box { width: 14px; height: 14px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h2>Task 2 — Value-Based Coloring</h2>
+  <svg id="chart"></svg>
+  <div class="legend">
+    <div class="legend-item"><div class="legend-box" style="background:red"></div> > 60 (Red)</div>
+    <div class="legend-item"><div class="legend-box" style="background:steelblue"></div> 40–60 (Blue)</div>
+    <div class="legend-item"><div class="legend-box" style="background:green"></div> &lt; 40 (Green)</div>
+  </div>
+
+  <script>
+    const data = [25, 55, 72, 38, 65, 48, 80, 20, 60, 43];
+
+    // ── Color function based on value ──────────────────────────────
+    function getColor(value) {
+      if (value > 60)  return "red";
+      if (value >= 40) return "steelblue";
+      return "green";
+    }
+
+    const margin = { top: 30, right: 30, bottom: 40, left: 40 };
+    const svgWidth  = 600;
+    const svgHeight = 300;
+    const width  = svgWidth  - margin.left - margin.right;
+    const height = svgHeight - margin.top  - margin.bottom;
+
+    const svg = d3.select("#chart")
+      .attr("width",  svgWidth)
+      .attr("height", svgHeight)
+      .append("g")
+      .attr("transform", `translate(${margin.left},${margin.top})`);
+
+    const x = d3.scaleBand()
+      .domain(data.map((_, i) => i))
+      .range([0, width])
+      .padding(0.35);
+
+    const y = d3.scaleLinear()
+      .domain([0, d3.max(data)])
+      .range([height, 0]);
+
+    svg.append("g")
+      .attr("transform", `translate(0,${height})`)
+      .call(d3.axisBottom(x).tickFormat(i => `Bar ${i+1}`))
+      .selectAll("text").style("fill","#aaa").style("font-size","11px");
+
+    svg.append("g")
+      .call(d3.axisLeft(y))
+      .selectAll("text").style("fill","#aaa");
+
+    // Reference line at 40 and 60
+    [40, 60].forEach(val => {
+      svg.append("line")
+        .attr("x1", 0).attr("x2", width)
+        .attr("y1", y(val)).attr("y2", y(val))
+        .attr("stroke", "#ffffff22").attr("stroke-dasharray","4,4");
+    });
+
+    svg.selectAll(".bar")
+      .data(data)
+      .enter()
+      .append("rect")
+      .attr("x", (_, i) => x(i))
+      .attr("y", d => y(d))
+      .attr("width", x.bandwidth())
+      .attr("height", d => height - y(d))
+      .attr("rx", 3)
+      .attr("fill", d => getColor(d)); // ← color by value
+  </script>
+</body>
+</html>

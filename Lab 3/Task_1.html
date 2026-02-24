@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LAB03 - Task 1: Improved Layout</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    body {
+      background: #1a1a2e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: monospace;
+      color: #eee;
+    }
+    h2 { margin-bottom: 20px; letter-spacing: 2px; }
+    svg { background: #16213e; border-radius: 10px; box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+    .bar { fill: steelblue; }
+  </style>
+</head>
+<body>
+  <h2>Task 1 — Improved Chart Layout</h2>
+  <svg id="chart"></svg>
+
+  <script>
+    const data = [25, 55, 72, 38, 65, 48, 80, 20, 60, 43];
+
+    const margin = { top: 30, right: 30, bottom: 40, left: 40 };
+    const svgWidth  = 600;
+    const svgHeight = 300; // ← Changed to 300 as required
+
+    const width  = svgWidth  - margin.left - margin.right;
+    const height = svgHeight - margin.top  - margin.bottom;
+
+    const svg = d3.select("#chart")
+      .attr("width",  svgWidth)
+      .attr("height", svgHeight)
+      .append("g")
+      .attr("transform", `translate(${margin.left},${margin.top})`);
+
+    // X scale — more padding = more space between bars
+    const x = d3.scaleBand()
+      .domain(data.map((_, i) => i))
+      .range([0, width])
+      .padding(0.35); // increased spacing
+
+    // Y scale — bars grow from bottom
+    const y = d3.scaleLinear()
+      .domain([0, d3.max(data)])
+      .range([height, 0]); // 0 at bottom, max at top
+
+    // Axes
+    svg.append("g")
+      .attr("transform", `translate(0,${height})`)
+      .call(d3.axisBottom(x).tickFormat(i => `Bar ${i+1}`))
+      .selectAll("text").style("fill","#aaa").style("font-size","11px");
+
+    svg.append("g")
+      .call(d3.axisLeft(y))
+      .selectAll("text").style("fill","#aaa");
+
+    // Bars — anchored to bottom via y(d) and height - y(d)
+    svg.selectAll(".bar")
+      .data(data)
+      .enter()
+      .append("rect")
+      .attr("class", "bar")
+      .attr("x", (_, i) => x(i))
+      .attr("y", d => y(d))               // top of bar
+      .attr("width", x.bandwidth())       // bandwidth auto-sizes to fit with padding
+      .attr("height", d => height - y(d)) // grows from bottom
+      .attr("rx", 3);
+  </script>
+</body>
+</html>

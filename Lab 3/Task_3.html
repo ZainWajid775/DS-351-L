@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LAB03 - Task 3: Index-Based Coloring</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    body {
+      background: #1a1a2e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: monospace;
+      color: #eee;
+    }
+    h2 { margin-bottom: 20px; letter-spacing: 2px; }
+    svg { background: #16213e; border-radius: 10px; box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+    p { font-size: 13px; color: #aaa; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Task 3 — Index-Based Coloring</h2>
+  <svg id="chart"></svg>
+  <p>Each bar's color is determined by its index — no two adjacent bars share a color.</p>
+
+  <script>
+    const data = [25, 55, 72, 38, 65, 48, 80, 20, 60, 43];
+
+    // ── Color palette: 5 distinct colors, cycling by index ──────────
+    // Using modulo ensures no two adjacent bars share a color
+    // as long as palette length >= 2 (adjacent bars will be palette[i%n] vs palette[(i+1)%n])
+    const palette = ["#e63946", "#f4a261", "#2a9d8f", "#457b9d", "#a8dadc"];
+
+    function getColorByIndex(index) {
+      return palette[index % palette.length];
+    }
+
+    const margin = { top: 30, right: 30, bottom: 40, left: 40 };
+    const svgWidth  = 600;
+    const svgHeight = 300;
+    const width  = svgWidth  - margin.left - margin.right;
+    const height = svgHeight - margin.top  - margin.bottom;
+
+    const svg = d3.select("#chart")
+      .attr("width",  svgWidth)
+      .attr("height", svgHeight)
+      .append("g")
+      .attr("transform", `translate(${margin.left},${margin.top})`);
+
+    const x = d3.scaleBand()
+      .domain(data.map((_, i) => i))
+      .range([0, width])
+      .padding(0.35);
+
+    const y = d3.scaleLinear()
+      .domain([0, d3.max(data)])
+      .range([height, 0]);
+
+    svg.append("g")
+      .attr("transform", `translate(0,${height})`)
+      .call(d3.axisBottom(x).tickFormat(i => `Bar ${i+1}`))
+      .selectAll("text").style("fill","#aaa").style("font-size","11px");
+
+    svg.append("g")
+      .call(d3.axisLeft(y))
+      .selectAll("text").style("fill","#aaa");
+
+    svg.selectAll(".bar")
+      .data(data)
+      .enter()
+      .append("rect")
+      .attr("x", (_, i) => x(i))
+      .attr("y", d => y(d))
+      .attr("width", x.bandwidth())
+      .attr("height", d => height - y(d))
+      .attr("rx", 3)
+      .attr("fill", (_, i) => getColorByIndex(i)); // ← color by index
+  </script>
+</body>
+</html>
