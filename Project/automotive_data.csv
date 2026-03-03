@@ -1,0 +1,199 @@
+Brand,Model,Year,Price,Mileage,FuelType,Transmission,HP,MPG,Category
+Toyota,Camry,2020,24000,15000,Gasoline,Automatic,203,32,Sedan
+Toyota,Camry,2022,26500,4000,Gasoline,Automatic,203,32,Sedan
+Toyota,Corolla,2021,20000,12000,Gasoline,Automatic,169,35,Sedan
+Toyota,Corolla,2023,21500,1000,Gasoline,Automatic,169,35,Sedan
+Toyota,RAV4,2022,28000,8000,Hybrid,Automatic,219,40,SUV
+Toyota,RAV4,2021,26500,14000,Gasoline,Automatic,203,30,SUV
+Toyota,Highlander,2021,36000,20000,Gasoline,Automatic,295,24,SUV
+Toyota,Highlander,2023,39000,3000,Hybrid,Automatic,243,36,SUV
+Toyota,Tacoma,2020,32000,18000,Gasoline,Manual,278,20,Truck
+Toyota,Tacoma,2022,37000,7000,Gasoline,Automatic,278,20,Truck
+Toyota,Tundra,2022,48000,9000,Gasoline,Automatic,389,17,Truck
+Toyota,Tundra,2021,44000,17000,Gasoline,Automatic,381,16,Truck
+Toyota,4Runner,2021,40000,15000,Gasoline,Automatic,270,17,SUV
+Toyota,Prius,2022,27000,6000,Hybrid,Automatic,121,52,Sedan
+Toyota,Prius,2020,24000,22000,Hybrid,Automatic,121,50,Sedan
+Toyota,Supra,2022,55000,5000,Gasoline,Automatic,382,25,Sports
+Toyota,Venza,2021,33000,12000,Hybrid,Automatic,219,40,SUV
+Honda,Civic,2021,22000,10000,Gasoline,Automatic,158,36,Sedan
+Honda,Civic,2023,24000,2000,Gasoline,Automatic,158,36,Sedan
+Honda,Accord,2022,27000,5000,Gasoline,Automatic,192,33,Sedan
+Honda,Accord,2020,25000,19000,Gasoline,Automatic,192,33,Sedan
+Honda,CR-V,2021,29000,14000,Hybrid,Automatic,212,38,SUV
+Honda,CR-V,2023,31000,1500,Gasoline,Automatic,190,30,SUV
+Honda,Pilot,2020,35000,22000,Gasoline,Automatic,280,22,SUV
+Honda,Pilot,2022,39000,8000,Gasoline,Automatic,285,24,SUV
+Honda,Ridgeline,2021,38000,16000,Gasoline,Automatic,280,21,Truck
+Honda,Passport,2022,36000,9000,Gasoline,Automatic,280,22,SUV
+Honda,HR-V,2022,24000,7000,Gasoline,Automatic,158,32,SUV
+Honda,Odyssey,2021,36000,15000,Gasoline,Automatic,280,22,SUV
+Honda,Insight,2021,25000,11000,Hybrid,Automatic,151,52,Sedan
+Ford,Mustang,2022,35000,6000,Gasoline,Manual,450,21,Sports
+Ford,Mustang,2020,33000,14000,Gasoline,Manual,450,20,Sports
+Ford,F-150,2021,42000,18000,Gasoline,Automatic,400,20,Truck
+Ford,F-150,2023,52000,3000,Electric,Automatic,563,78,Truck
+Ford,F-150,2022,46000,9000,Gasoline,Automatic,400,20,Truck
+Ford,Explorer,2022,38000,9000,Gasoline,Automatic,300,24,SUV
+Ford,Explorer,2020,35000,21000,Gasoline,Automatic,300,24,SUV
+Ford,Bronco,2021,40000,11000,Gasoline,Manual,270,20,SUV
+Ford,Bronco,2023,46000,4000,Gasoline,Manual,330,22,SUV
+Ford,Escape,2020,26000,20000,Hybrid,Automatic,200,41,SUV
+Ford,Edge,2021,33000,15000,Gasoline,Automatic,250,25,SUV
+Ford,Maverick,2022,22000,8000,Hybrid,Automatic,191,42,Truck
+Ford,Mustang Mach-E,2022,47000,7000,Electric,Automatic,346,100,SUV
+Ford,Expedition,2022,55000,10000,Gasoline,Automatic,375,18,SUV
+BMW,3 Series,2022,45000,5000,Gasoline,Automatic,255,30,Sedan
+BMW,3 Series,2020,42000,17000,Gasoline,Automatic,255,29,Sedan
+BMW,5 Series,2021,55000,12000,Gasoline,Automatic,335,27,Sedan
+BMW,5 Series,2023,62000,2000,Gasoline,Automatic,335,28,Sedan
+BMW,X5,2022,60000,8000,Gasoline,Automatic,335,25,SUV
+BMW,X5,2021,58000,14000,Gasoline,Automatic,335,24,SUV
+BMW,M3,2022,70000,3000,Gasoline,Manual,473,18,Sports
+BMW,M4,2022,75000,4000,Gasoline,Manual,473,18,Sports
+BMW,X3,2021,48000,14000,Gasoline,Automatic,248,28,SUV
+BMW,X7,2022,76000,7000,Gasoline,Automatic,335,21,SUV
+BMW,4 Series,2021,52000,9000,Gasoline,Automatic,255,30,Sedan
+BMW,iX,2022,84000,5000,Electric,Automatic,516,86,SUV
+BMW,i4,2022,66000,4000,Electric,Automatic,335,97,Sedan
+BMW,8 Series,2021,90000,8000,Gasoline,Automatic,523,19,Sports
+Mercedes,C-Class,2022,47000,6000,Gasoline,Automatic,255,29,Sedan
+Mercedes,C-Class,2020,44000,18000,Gasoline,Automatic,255,28,Sedan
+Mercedes,E-Class,2021,57000,10000,Gasoline,Automatic,362,26,Sedan
+Mercedes,E-Class,2023,63000,2000,Gasoline,Automatic,362,27,Sedan
+Mercedes,GLE,2022,62000,7000,Gasoline,Automatic,362,23,SUV
+Mercedes,GLE,2020,58000,19000,Gasoline,Automatic,362,22,SUV
+Mercedes,AMG GT,2021,80000,4000,Gasoline,Automatic,523,17,Sports
+Mercedes,AMG C63,2022,78000,5000,Gasoline,Automatic,503,18,Sports
+Mercedes,GLC,2020,50000,16000,Gasoline,Automatic,255,27,SUV
+Mercedes,GLC,2022,56000,6000,Gasoline,Automatic,255,27,SUV
+Mercedes,EQS,2022,105000,5000,Electric,Automatic,516,100,Sedan
+Mercedes,S-Class,2022,112000,4000,Gasoline,Automatic,429,22,Sedan
+Mercedes,GLS,2021,92000,11000,Gasoline,Automatic,362,19,SUV
+Audi,A4,2022,43000,7000,Gasoline,Automatic,201,28,Sedan
+Audi,A4,2020,40000,18000,Gasoline,Automatic,201,27,Sedan
+Audi,A6,2021,54000,11000,Gasoline,Automatic,261,27,Sedan
+Audi,A6,2023,60000,2000,Gasoline,Automatic,261,28,Sedan
+Audi,Q5,2022,47000,8000,Gasoline,Automatic,261,27,SUV
+Audi,Q5,2020,44000,20000,Gasoline,Automatic,248,25,SUV
+Audi,Q7,2021,58000,13000,Gasoline,Automatic,335,22,SUV
+Audi,R8,2022,145000,2000,Gasoline,Automatic,562,15,Sports
+Audi,A3,2021,35000,10000,Gasoline,Automatic,184,31,Sedan
+Audi,Q8,2022,72000,7000,Gasoline,Automatic,335,21,SUV
+Audi,e-tron,2021,66000,12000,Electric,Automatic,402,78,SUV
+Audi,TT,2021,52000,9000,Gasoline,Automatic,228,26,Sports
+Audi,A5,2022,48000,6000,Gasoline,Automatic,261,29,Sports
+Tesla,Model 3,2022,42000,8000,Electric,Automatic,346,138,Sedan
+Tesla,Model 3,2020,38000,21000,Electric,Automatic,283,130,Sedan
+Tesla,Model Y,2022,52000,6000,Electric,Automatic,384,123,SUV
+Tesla,Model Y,2023,47000,2000,Electric,Automatic,384,126,SUV
+Tesla,Model S,2021,90000,10000,Electric,Automatic,670,120,Sedan
+Tesla,Model S,2023,95000,3000,Electric,Automatic,670,124,Sedan
+Tesla,Model X,2021,100000,9000,Electric,Automatic,670,102,SUV
+Tesla,Model X,2023,108000,2000,Electric,Automatic,670,107,SUV
+Tesla,Cybertruck,2022,60000,3000,Electric,Automatic,600,100,Truck
+Tesla,Model 3 LR,2021,48000,12000,Electric,Automatic,358,134,Sedan
+Chevrolet,Silverado,2021,40000,17000,Gasoline,Automatic,355,20,Truck
+Chevrolet,Silverado,2023,48000,4000,Gasoline,Automatic,420,19,Truck
+Chevrolet,Camaro,2022,32000,7000,Gasoline,Manual,455,19,Sports
+Chevrolet,Camaro,2020,30000,16000,Gasoline,Manual,335,20,Sports
+Chevrolet,Equinox,2021,27000,15000,Gasoline,Automatic,170,28,SUV
+Chevrolet,Equinox,2023,30000,3000,Gasoline,Automatic,175,29,SUV
+Chevrolet,Tahoe,2022,52000,9000,Gasoline,Automatic,355,21,SUV
+Chevrolet,Tahoe,2020,48000,20000,Gasoline,Automatic,355,20,SUV
+Chevrolet,Malibu,2020,22000,21000,Gasoline,Automatic,160,29,Sedan
+Chevrolet,Blazer,2022,37000,8000,Gasoline,Automatic,228,26,SUV
+Chevrolet,Colorado,2021,30000,14000,Gasoline,Manual,308,18,Truck
+Chevrolet,Corvette,2022,65000,3000,Gasoline,Automatic,495,19,Sports
+Chevrolet,Traverse,2021,36000,15000,Gasoline,Automatic,310,22,SUV
+Hyundai,Elantra,2021,20000,11000,Gasoline,Automatic,147,37,Sedan
+Hyundai,Elantra,2023,22000,2000,Gasoline,Automatic,147,37,Sedan
+Hyundai,Sonata,2022,25000,7000,Hybrid,Automatic,192,52,Sedan
+Hyundai,Sonata,2020,23000,18000,Gasoline,Automatic,180,32,Sedan
+Hyundai,Tucson,2021,28000,13000,Gasoline,Automatic,187,28,SUV
+Hyundai,Tucson,2023,31000,2000,Hybrid,Automatic,226,38,SUV
+Hyundai,Santa Fe,2022,33000,8000,Gasoline,Automatic,191,25,SUV
+Hyundai,Ioniq 5,2022,45000,5000,Electric,Automatic,320,114,SUV
+Hyundai,Ioniq 5,2023,47000,2000,Electric,Automatic,320,116,SUV
+Hyundai,Palisade,2021,36000,14000,Gasoline,Automatic,291,21,SUV
+Hyundai,Kona,2021,23000,13000,Gasoline,Automatic,147,30,SUV
+Hyundai,Ioniq 6,2023,41000,1500,Electric,Automatic,320,140,Sedan
+Nissan,Altima,2021,23000,14000,Gasoline,Automatic,188,32,Sedan
+Nissan,Altima,2023,25000,2000,Gasoline,Automatic,188,32,Sedan
+Nissan,Sentra,2022,19000,8000,Gasoline,Automatic,149,39,Sedan
+Nissan,Rogue,2021,28000,12000,Gasoline,Automatic,181,30,SUV
+Nissan,Rogue,2023,30000,2000,Gasoline,Automatic,201,32,SUV
+Nissan,Murano,2020,34000,19000,Gasoline,Automatic,260,23,SUV
+Nissan,Frontier,2022,32000,10000,Gasoline,Manual,310,18,Truck
+Nissan,Pathfinder,2022,36000,9000,Gasoline,Automatic,284,24,SUV
+Nissan,Armada,2021,52000,14000,Gasoline,Automatic,400,16,SUV
+Nissan,Leaf,2022,28000,7000,Electric,Automatic,147,111,Sedan
+Nissan,Ariya,2023,44000,2000,Electric,Automatic,238,100,SUV
+Kia,Telluride,2022,38000,7000,Gasoline,Automatic,291,23,SUV
+Kia,Telluride,2020,35000,18000,Gasoline,Automatic,291,22,SUV
+Kia,Sportage,2022,28000,9000,Gasoline,Automatic,187,28,SUV
+Kia,Sportage,2023,30000,2000,Hybrid,Automatic,227,38,SUV
+Kia,Sorento,2021,32000,12000,Gasoline,Automatic,281,25,SUV
+Kia,EV6,2022,42000,6000,Electric,Automatic,320,117,SUV
+Kia,EV6,2023,44000,1500,Electric,Automatic,320,117,SUV
+Kia,K5,2022,26000,8000,Gasoline,Automatic,180,34,Sedan
+Kia,Stinger,2021,37000,11000,Gasoline,Automatic,365,22,Sports
+Kia,Carnival,2022,33000,9000,Gasoline,Automatic,290,22,SUV
+Volkswagen,Jetta,2021,21000,12000,Gasoline,Automatic,158,38,Sedan
+Volkswagen,Jetta,2023,23000,2000,Gasoline,Automatic,158,38,Sedan
+Volkswagen,Passat,2021,26000,14000,Gasoline,Automatic,174,33,Sedan
+Volkswagen,Tiguan,2022,29000,8000,Gasoline,Automatic,184,28,SUV
+Volkswagen,Tiguan,2020,27000,19000,Gasoline,Automatic,184,27,SUV
+Volkswagen,Atlas,2022,38000,10000,Gasoline,Automatic,276,22,SUV
+Volkswagen,ID.4,2022,40000,7000,Electric,Automatic,295,107,SUV
+Volkswagen,ID.4,2023,42000,2000,Electric,Automatic,295,107,SUV
+Volkswagen,Golf GTI,2022,32000,6000,Gasoline,Manual,228,27,Sports
+Volkswagen,Golf R,2022,44000,5000,Gasoline,Manual,315,25,Sports
+Subaru,Outback,2021,30000,12000,Gasoline,Automatic,182,30,SUV
+Subaru,Outback,2023,33000,2000,Gasoline,Automatic,182,30,SUV
+Subaru,Forester,2022,28000,8000,Gasoline,Automatic,182,30,SUV
+Subaru,Crosstrek,2021,23000,11000,Gasoline,Automatic,152,33,SUV
+Subaru,Impreza,2021,20000,13000,Gasoline,Automatic,152,36,Sedan
+Subaru,WRX,2022,30000,7000,Gasoline,Manual,271,23,Sports
+Subaru,WRX STI,2021,40000,9000,Gasoline,Manual,310,20,Sports
+Subaru,Ascent,2022,36000,10000,Gasoline,Automatic,260,22,SUV
+Mazda,Mazda3,2022,24000,7000,Gasoline,Automatic,186,35,Sedan
+Mazda,Mazda3,2020,22000,18000,Gasoline,Automatic,186,34,Sedan
+Mazda,CX-5,2022,29000,9000,Gasoline,Automatic,187,28,SUV
+Mazda,CX-5,2021,28000,14000,Gasoline,Automatic,187,28,SUV
+Mazda,CX-9,2021,38000,13000,Gasoline,Automatic,250,23,SUV
+Mazda,MX-5 Miata,2022,29000,5000,Gasoline,Manual,181,34,Sports
+Mazda,MX-5 Miata,2020,27000,13000,Gasoline,Manual,181,33,Sports
+Mazda,CX-30,2022,25000,8000,Gasoline,Automatic,186,32,SUV
+Jeep,Wrangler,2022,38000,8000,Gasoline,Manual,285,18,SUV
+Jeep,Wrangler,2020,35000,19000,Gasoline,Manual,285,17,SUV
+Jeep,Grand Cherokee,2022,42000,9000,Gasoline,Automatic,357,21,SUV
+Jeep,Grand Cherokee,2020,38000,20000,Gasoline,Automatic,295,21,SUV
+Jeep,Gladiator,2021,40000,13000,Gasoline,Manual,285,19,Truck
+Jeep,Compass,2022,26000,11000,Gasoline,Automatic,177,27,SUV
+Jeep,Cherokee,2021,30000,15000,Gasoline,Automatic,271,24,SUV
+Jeep,4xe Wrangler,2022,51000,7000,Hybrid,Automatic,375,49,SUV
+Dodge,Challenger,2022,32000,8000,Gasoline,Manual,375,19,Sports
+Dodge,Challenger,2020,30000,17000,Gasoline,Manual,375,18,Sports
+Dodge,Charger,2022,34000,9000,Gasoline,Automatic,370,20,Sedan
+Dodge,Charger,2021,32000,14000,Gasoline,Automatic,370,19,Sedan
+Dodge,Durango,2022,44000,10000,Gasoline,Automatic,360,19,SUV
+Dodge,Challenger Hellcat,2022,62000,4000,Gasoline,Manual,717,13,Sports
+Dodge,Charger Scat Pack,2021,44000,9000,Gasoline,Automatic,485,16,Sports
+Porsche,911,2022,110000,3000,Gasoline,Automatic,379,22,Sports
+Porsche,911,2021,105000,7000,Gasoline,Automatic,379,21,Sports
+Porsche,Cayenne,2022,75000,6000,Gasoline,Automatic,335,21,SUV
+Porsche,Macan,2021,56000,10000,Gasoline,Automatic,261,22,SUV
+Porsche,Panamera,2022,92000,5000,Gasoline,Automatic,330,24,Sedan
+Porsche,Taycan,2022,84000,5000,Electric,Automatic,402,79,Sedan
+Porsche,Taycan,2023,88000,2000,Electric,Automatic,402,82,Sedan
+Porsche,911 Turbo,2022,172000,2000,Gasoline,Automatic,572,18,Sports
+Rivian,R1T,2022,68000,5000,Electric,Automatic,835,70,Truck
+Rivian,R1S,2022,72000,4000,Electric,Automatic,835,69,SUV
+Rivian,R1T,2023,73000,2000,Electric,Automatic,835,73,Truck
+Lucid,Air,2022,89000,4000,Electric,Automatic,500,131,Sedan
+Lucid,Air Grand Touring,2022,140000,2000,Electric,Automatic,800,125,Sedan
+Genesis,GV80,2022,55000,8000,Gasoline,Automatic,300,22,SUV
+Genesis,G80,2022,50000,7000,Gasoline,Automatic,300,24,Sedan
+Genesis,GV70,2023,48000,3000,Gasoline,Automatic,300,24,SUV
+Genesis,G70,2021,38000,11000,Gasoline,Automatic,252,27,Sports
